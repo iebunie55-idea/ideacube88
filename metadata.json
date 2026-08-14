@@ -1,0 +1,6 @@
+{
+  "name": "아이디어큐브코딩학원 AI 상담관리",
+  "description": "학부모 전화 상담 음성 및 텍스트를 Gemini AI로 분석하여 학생·상담 정보를 구조화하고 후속 관리와 보고서 생성을 지원하는 학원 상담관리 시스템",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
